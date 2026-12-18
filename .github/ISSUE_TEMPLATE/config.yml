@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ideas and questions
+    url: https://github.com/benjaminwald1/wald-community/discussions
+    about: Ask questions and share ideas in Discussions.

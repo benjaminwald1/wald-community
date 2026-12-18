@@ -1,0 +1,27 @@
+name: Wald got it wrong
+description: Report a wrong, made-up or unhelpful answer from askwald.com
+labels: ["wrong answer"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Please don't include anything personal from your chat (names, places, contact details)."
+  - type: textarea
+    id: question
+    attributes:
+      label: What you asked
+      description: Copy it exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What Wald said
+      description: Copy it exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: The right answer, and how you know
+    validations:
+      required: true

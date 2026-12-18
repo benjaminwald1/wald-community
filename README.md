@@ -1,0 +1,43 @@
+# Help teach Wald
+
+**Wald** is an AI being built from scratch: its own model, trained only on public-domain and openly licensed text, never on
+answers written by other companies' chatbots. You can talk to it at [askwald.com](https://askwald.com).
+
+It's still young. On its hidden multiple-choice test it gets about 44% right (guessing gets 25%), and it still slips on things
+a ten-year-old knows. This repository is where anyone in the world can help it get better.
+
+## How you can help
+
+| What | Where | Skill needed |
+|---|---|---|
+| **Report a mistake** Wald made on askwald.com | [Open a "Wald got it wrong" issue](../../issues/new?template=wrong-answer.yml) | None |
+| **Write lessons**: short chats showing a good answer | `lessons/` ([format](lessons/README.md)) | Know a subject well |
+| **Add your language**: lessons in languages Wald is weak in | `lessons/` | Speak the language |
+| **Write drills**: code that makes thousands of correct practice chats | `tools/drills.py` | Python |
+| **Improve Wald's tools**: calculator, equation solver, safe code runner | `tools/wald_tools.py` | Python |
+| **Ideas and questions** | [Discussions](../../discussions) | None |
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md): it has the rules every contribution must follow.
+
+## Who owns what
+
+Wald is open to help, but it has one owner (GitHub: benjaminwald1), who has the final say.
+
+- **Shared with everyone:** everything in this repository. Code is under the [Apache License 2.0](LICENSE); lessons are
+  dedicated to the public domain under [CC0](lessons/LICENSE-CC0), so anyone can use them, not just Wald.
+- **Kept by the owner:** the name "Wald" and its logo ([TRADEMARK.md](TRADEMARK.md)), the official Wald model and its
+  weights, the training code, askwald.com and the Wald apps.
+- **Decided by the owner:** which contributions are merged, and which are used to train Wald. A merged lesson is not
+  guaranteed to be trained on.
+
+Everyone who helps is credited in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
+## Try the tools
+
+```bash
+cd scripts
+python make_drills.py 5               # five practice chats, made by code
+python check_lessons.py ../lessons/*.jsonl   # check lessons before you send them
+```
+
+Python 3.10+ only; `pip install sympy` if you want the equation solver.
