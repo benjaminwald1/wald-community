@@ -1,17 +1,27 @@
 # Help teach Wald
 
 **Wald Scratch** is an AI being built from scratch: its own model, trained only on public-domain and openly licensed text,
-never on answers written by other companies' chatbots. Talk to it at [askwald.com](https://askwald.com) (pick **Wald Scratch**
-in the model menu), and read the overview at [askwald.com/help](https://askwald.com/help).
+never on answers written by other companies' chatbots. Talk to it at [askwald.com](https://askwald.com/?model=scratch), and read the overview at [askwald.com/help](https://askwald.com/help).
 
 It's still young. On its hidden multiple-choice test it gets about 44% right (guessing gets 25%), and it still slips on things
 a ten-year-old knows. This repository is where anyone in the world can help it get better.
 
-## How you can help
+## The biggest need: GPUs
+
+Wald Scratch trains on rented and free GPUs, and GPU time is what holds it back most. A bigger, smarter version needs many
+hours on data-center GPUs (A100, H100, TPUs or similar). If you, your company, school or lab can give **cloud GPU credits**
+or **GPU hours**, say so on [Discord](https://discord.gg/ZTTRXWqZJ) or in [Discussions](../../discussions). Supporters are
+thanked by name, if they want. Please don't send money: Wald only accepts GPU time and credits, and the owner agrees every
+offer before it's used.
+
+## Other ways to help
+
+The quickest: open [askwald.com](https://askwald.com/?model=scratch), ask Wald Scratch something you know, and tap the flag
+under any wrong answer. No account needed.
 
 | What | Where | Skill needed |
 |---|---|---|
-| **Report a mistake** Wald made on askwald.com | [Open a "Wald got it wrong" issue](../../issues/new?template=wrong-answer.yml) | None |
+| **Report a mistake** in detail | [Open a "Wald got it wrong" issue](../../issues/new?template=wrong-answer.yml) | None |
 | **Write lessons**: short chats showing a good answer | `lessons/` ([format](lessons/README.md)) | Know a subject well |
 | **Add your language**: lessons in languages Wald is weak in | `lessons/` | Speak the language |
 | **Write drills**: code that makes thousands of correct practice chats | `tools/drills.py` | Python |
