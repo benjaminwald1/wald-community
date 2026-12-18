@@ -17,6 +17,7 @@ a ten-year-old knows. This repository is where anyone in the world can help it g
 | **Write drills**: code that makes thousands of correct practice chats | `tools/drills.py` | Python |
 | **Improve Wald's tools**: calculator, equation solver, safe code runner | `tools/wald_tools.py` | Python |
 | **Ideas and questions** | [Discussions](../../discussions) | None |
+| **Chat with other helpers** | [Discord](https://discord.gg/ZTTRXWqZJ) | None |
 
 Start with [CONTRIBUTING.md](CONTRIBUTING.md): it has the rules every contribution must follow.
 
