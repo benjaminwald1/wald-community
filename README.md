@@ -1,7 +1,8 @@
 # Help teach Wald
 
-**Wald** is an AI being built from scratch: its own model, trained only on public-domain and openly licensed text, never on
-answers written by other companies' chatbots. You can talk to it at [askwald.com](https://askwald.com).
+**Wald Scratch** is an AI being built from scratch: its own model, trained only on public-domain and openly licensed text,
+never on answers written by other companies' chatbots. Talk to it at [askwald.com](https://askwald.com) (pick **Wald Scratch**
+in the model menu), and read the overview at [askwald.com/help](https://askwald.com/help).
 
 It's still young. On its hidden multiple-choice test it gets about 44% right (guessing gets 25%), and it still slips on things
 a ten-year-old knows. This repository is where anyone in the world can help it get better.
