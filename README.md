@@ -33,6 +33,8 @@ Wald is open to help, but it has one owner (GitHub: benjaminwald1), who has the 
 
 Everyone who helps is credited in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
+Merged lessons are also published as a dataset on Hugging Face: [askwald/community-lessons](https://huggingface.co/datasets/askwald/community-lessons).
+
 ## Try the tools
 
 ```bash
