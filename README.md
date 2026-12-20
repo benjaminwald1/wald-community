@@ -38,7 +38,8 @@ Wald is open to help, but it has one owner (GitHub: benjaminwald1), who has the 
 - **Shared with everyone:** everything in this repository. Code is under the [Apache License 2.0](LICENSE); lessons are
   dedicated to the public domain under [CC0](lessons/LICENSE-CC0), so anyone can use them, not just Wald.
 - **Kept by the owner:** the name "Wald" and its logo ([TRADEMARK.md](TRADEMARK.md)), the official Wald model and its
-  weights, the training code, askwald.com and the Wald apps.
+  weights (all rights reserved, not licensed to anyone: see [NOTICE](NOTICE)), the training code, askwald.com and the
+  Wald apps.
 - **Decided by the owner:** which contributions are merged, and which are used to train Wald. A merged lesson is not
   guaranteed to be trained on.
 

@@ -5,3 +5,8 @@ Code is licensed under the Apache License, Version 2.0 (LICENSE).
 Lessons in lessons/ are dedicated to the public domain under CC0 1.0 (lessons/LICENSE-CC0), except lessons marked
 "CC-BY-4.0", which keep their own license and the credit named in their "source" field.
 "Wald" is not licensed by either; see TRADEMARK.md.
+
+The official Wald model weights (every checkpoint, in any format) are not part of this repository and are not licensed
+to anyone: all rights reserved, Copyright 2026 Benjamin Wald. No one may copy, use, share or publish them without written
+permission. A copy taken from a training machine or any other leak is unauthorized, and Wald's weights carry marks that
+identify them.
